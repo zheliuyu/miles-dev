@@ -10,6 +10,9 @@ and the in-tree `docker/npu_patch/` tree are not this path. The launcher is
 
 This is one host and one model, not a claim that every Ascend generation runs Miles.
 
+A separate [feasibility note](/hardware-platforms/ascend-npu-torchtitan) covers a
+torchtitan-ascend backend; it is not implemented.
+
 ## Image
 
 There is no Miles image for Ascend. Start from the TorchNPU image that matches the stack this loop
